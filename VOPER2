@@ -1,0 +1,18 @@
+import tkinter as tk
+from tkinter import messagebox
+
+# create the window
+root = tk.Tk()
+root.withdraw()   # hides the main window
+
+# popup message
+# messagebox.showinfo("Hello", "This is a pop-up message!")
+
+# root.mainloop()
+
+
+age = 18
+if age > 18:
+    print("You can vote")
+else:
+    print("You cannot vote")
